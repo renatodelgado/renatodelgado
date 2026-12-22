@@ -1,9 +1,7 @@
 <h1 align="center">Hi 👋, I'm Renato Delgado</h1>
-<h3 align="center">A Systems Development & Analysis student from Brazil</h3>
+<h3 align="center">A Systems Developer & Analyst from Brazil</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=renatodelgado&label=Profile%20views&color=5cc0ff&style=plastic" alt="renatodelgado" /> </p>
-
-- 🌱 I’m currently learning **JavaScript, Node, MySQL and Figma**
 
 - 👨‍💻 All of my projects are available at [https://github.com/renatodelgado/](https://github.com/renatodelgado/)
 
